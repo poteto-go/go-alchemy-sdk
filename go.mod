@@ -5,7 +5,7 @@ go 1.26
 require (
 	github.com/agiledragon/gomonkey v2.0.2+incompatible
 	github.com/ethereum/go-ethereum v1.17.10
-	github.com/go-viper/mapstructure/v2 v2.5.0
+	github.com/go-viper/mapstructure/v2 v2.6.0
 	github.com/golang-jwt/jwt/v5 v5.3.1
 	github.com/gorilla/websocket v1.5.3
 	github.com/jarcoal/httpmock v1.4.2
